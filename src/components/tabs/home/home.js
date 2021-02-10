@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
+
 import HomeCard from './homeCard';
 import HomeStats from './homeStatistics';
-
 import fetchData from '../../../api';
 class Home extends Component {
   constructor(props) {
